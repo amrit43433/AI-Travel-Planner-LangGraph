@@ -171,10 +171,3 @@ PostgreSQL stores checkpoints under a `thread_id`. The CLI currently uses a fixe
 - **PostgreSQL and Psycopg:** Persistent checkpoints and database connectivity
 - **Requests and python-dotenv:** HTTP requests and environment variable loading
 
-## Future improvements
-
-- Extract origin, destination, and travel dates from the request and use them to filter flight results.
-- Tailor hotel searches to the destination and budget.
-- Add API timeouts, retries, and clearer error messages.
-- Support follow-up requests with separate conversation threads.
-- Add automated tests for the tools, agents, and graph.
